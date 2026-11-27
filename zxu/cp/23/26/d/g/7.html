@@ -1,0 +1,1612 @@
+# **Java, Web Technology and JSP – Assignment Solutions**
+
+Below are solutions for Question 1 and Question 2, arranged according to the marks. The programs use simple HTML, CSS, JavaScript, XML, JSP and JDBC.
+
+I'll use straightforward examples that you can understand, write in your assignment, and demonstrate during your viva.
+
+# **QUESTION 1 – BLOCK 1**
+
+## **(a) Content Networks, Social Media and Web Services (6 Marks)**
+
+### **1. Content Networks**
+
+A Content Network is a network of computers and servers used to distribute digital content such as images, videos, audio and webpages to users.
+
+**Features:**
+
+- Distributes content across multiple servers.
+- Improves website loading speed.
+- Reduces load on the main server.
+- Provides better availability of content.
+- Supports multimedia content delivery.
+
+**Usefulness:** Content networks help me access websites, videos and educational materials quickly, even when many users are accessing them simultaneously.
+
+Example: Cloudflare CDN and Amazon CloudFront.
+
+### **2. Social Media**
+
+Social media refers to online platforms that allow people to communicate, share information, publish content and interact with others.
+
+**Features:**
+
+- User profile creation.
+- Sharing photos, videos and messages.
+- Online communication and collaboration.
+- Comments, likes and sharing.
+- Formation of online communities.
+
+**Usefulness:** I can use social media to communicate with friends, share knowledge, follow educational channels and stay updated with current events.
+
+Examples: Facebook , Instagram and LinkedIn.
+
+### **3. Web Services**
+
+Web services are software systems that allow different applications to communicate and exchange information over a network, usually through standard web protocols.
+
+**Features:**
+
+- Platform independent.
+- Supports communication between different applications.
+- Uses standard protocols such as HTTP and HTTPS.
+- Supports data exchange using XML or JSON.
+- Can be reused by multiple applications.
+
+**Usefulness:** Web services allow applications to exchange information. For example, a weather application can obtain weather information from an online weather service.
+
+Examples: REST APIs and SOAP web services.
+
+## **(b) Online Admission Form Using HTML, CSS and JavaScript (8 Marks)**
+
+### **(i) HTML Code (3 Marks)**
+
+Create a file named `admission.html`.
+
+```
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Institute Admission Form</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="validation.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Institute Admission Form</h2>
+
+<form onsubmit="return validateForm()">
+
+    <label>Candidate Name:</label>
+    <input type="text" id="candidate">
+
+    <label>Mother's Name:</label>
+    <input type="text" id="mother">
+
+    <label>Subject:</label>
+    <select id="subject">
+        <option value="">Select Subject</option>
+        <option>CS-01</option>
+        <option>CS-02</option>
+        <option>CS-03</option>
+        <option>CS-04</option>
+    </select>
+
+    <label>Fee of Subject:</label>
+    <input type="number" id="fee">
+
+    <label>Registered Earlier?</label>
+    <select id="registered">
+        <option value="">Select</option>
+        <option>Yes</option>
+        <option>No</option>
+    </select>
+
+    <label>Educational Background:</label>
+    <textarea id="education"></textarea>
+
+    <button type="submit">SUBMIT</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
+```
+
+### **(ii) External CSS Code (2 Marks)**
+
+Create a file named `style.css`.
+
+```
+body {
+    background-color: lightyellow;
+    color: darkgreen;
+    font-family: Arial;
+}
+
+.container {
+    width: 400px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: lightyellow;
+}
+
+h2 {
+    color: blue;
+    text-align: center;
+}
+
+label {
+    display: block;
+    font-size: 16pt;
+    font-style: italic;
+    margin-top: 12px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 7px;
+    box-sizing: border-box;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px;
+}
+```
+
+### **(iii) JavaScript Validation Code (3 Marks)**
+
+Create a file named `validation.js`.
+
+```
+function validateForm() {
+
+    let candidate =
+        document.getElementById("candidate").value;
+
+    let mother =
+        document.getElementById("mother").value;
+
+    let subject =
+        document.getElementById("subject").value;
+
+    let fee =
+        document.getElementById("fee").value;
+
+    let registered =
+        document.getElementById("registered").value;
+
+    let education =
+        document.getElementById("education").value;
+
+    if (
+        candidate.trim() === "" ||
+        mother.trim() === "" ||
+        subject === "" ||
+        fee.trim() === "" ||
+        registered === "" ||
+        education.trim() === ""
+    ) {
+        alert("Please fill all the fields!");
+        return false;
+    }
+
+    if (Number(fee) <= 0) {
+        alert("Please enter a valid fee!");
+        return false;
+    }
+
+    alert("Admission Form Submitted Successfully!");
+
+    return true;
+}
+```
+
+**How validation works:**
+
+1. JavaScript reads the values entered in the form.
+2. It checks whether any field is empty.
+3. If a field is empty, an alert message is displayed.
+4. `return false` prevents form submission.
+5. If all fields are filled correctly, a success message is displayed.
+
+Note: This is client-side validation. A real admission system should also validate the data on the server.
+
+### **Expected browser appearance**
+
+[Student Registration Form Name: Enter full name Father's...](https://images.openai.com/static-rsc-4/G_hOs7TPy6CkSUtsCDJun5L3-mkYPR2WRd34GWIWJld_YfMFTdzk6xwP9qVYx86k8lopcVqKYbdW8VqdE2tkeZ9q__gZIBOmUiFZMlN9I8jOzeSn7K2R3knvQEy5BV-6wlW3B1AScikMbaSHCEvTUjJ5YjipnSfYmsQ97NPo0dY?purpose=inline)
+
+[numerade.com](https://www.numerade.com/ask/question/sample-student-registration-from-do-the-form-with-html-php-code-also-validation-without-mysql-add-cookiesession-for-the-code-student-registration-form-name-enter-full-name-fathers-name-mothe-88978/?utm_source=chatgpt.com)
+
+**Files required:**
+
+```
+Admission/
+│
+├── admission.html
+├── style.css
+└── validation.js
+```
+
+## **(c) Departmental Store Webpages Using HTML Tables and CSS (6 Marks)**
+
+We will create two webpages:
+
+1. `items.html` – Displays the list of departmental store items.
+2. `orders.html` – Displays the items ordered by a customer.
+
+### **1. Items webpage –&#x20;**`items.html`
+
+```
+<!DOCTYPE html>
+<html>
+<head>
+<title>Departmental Store Items</title>
+
+<style>
+body {
+    font-family: "Times New Roman";
+    font-size: 12pt;
+}
+
+h2 {
+    text-align: center;
+}
+
+table {
+    width: 80%;
+    margin: auto;
+    background-color: lightblue;
+    border-collapse: collapse;
+}
+
+th {
+    font-size: 14pt;
+    font-weight: bold;
+    background-color: skyblue;
+}
+
+td, th {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: lightyellow;
+}
+
+tr:nth-child(odd) {
+    background-color: lightgreen;
+}
+</style>
+</head>
+
+<body>
+
+<div>
+<h2>Departmental Store Items</h2>
+
+<table>
+<tr>
+    <th>Item Code</th>
+    <th>Item Name</th>
+    <th>Unit Price</th>
+    <th>Date of Expiry</th>
+</tr>
+
+<tr>
+    <td>101</td>
+    <td>Milk</td>
+    <td>30</td>
+    <td>10-12-2026</td>
+</tr>
+
+<tr>
+    <td>102</td>
+    <td>Bread</td>
+    <td>40</td>
+    <td>05-12-2026</td>
+</tr>
+
+<tr>
+    <td>103</td>
+    <td>Butter</td>
+    <td>60</td>
+    <td>20-12-2026</td>
+</tr>
+
+<tr>
+    <td>104</td>
+    <td>Juice</td>
+    <td>50</td>
+    <td>15-01-2027</td>
+</tr>
+
+</table>
+</div>
+
+</body>
+</html>
+```
+
+### **2. Ordered items webpage –&#x20;**`orders.html`
+
+```
+<!DOCTYPE html>
+<html>
+<head>
+<title>Customer Order</title>
+
+<style>
+body {
+    font-family: "Times New Roman";
+    font-size: 12pt;
+}
+
+table {
+    width: 80%;
+    margin: auto;
+    background-color: lightblue;
+    border-collapse: collapse;
+}
+
+th {
+    font-size: 14pt;
+    font-weight: bold;
+    background-color: skyblue;
+}
+
+td, th {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: lightyellow;
+}
+
+tr:nth-child(odd) {
+    background-color: lightgreen;
+}
+
+.order-list {
+    background-color: lightblue;
+    font-family: Arial;
+    font-size: 12pt;
+    width: 75%;
+    margin: 20px auto;
+    padding: 20px 40px;
+}
+</style>
+</head>
+
+<body>
+
+<h2 align="center">Customer Ordered Items</h2>
+
+<table>
+<tr>
+    <th>Item Code</th>
+    <th>Item Name</th>
+    <th>Unit Price</th>
+    <th>Quantity</th>
+</tr>
+
+<tr>
+    <td>101</td>
+    <td>Milk</td>
+    <td>30</td>
+    <td>2</td>
+</tr>
+
+<tr>
+    <td>102</td>
+    <td>Bread</td>
+    <td>40</td>
+    <td>3</td>
+</tr>
+
+<tr>
+    <td>103</td>
+    <td>Butter</td>
+    <td>60</td>
+    <td>1</td>
+</tr>
+</table>
+
+<div class="order-list">
+    <h3>Ordered Items</h3>
+    <ol>
+        <li>Milk - Quantity 2</li>
+        <li>Bread - Quantity 3</li>
+        <li>Butter - Quantity 1</li>
+    </ol>
+</div>
+
+</body>
+</html>
+```
+
+### **Expected output**
+
+[10+ HTML/CSS Data Table Templates and Examples](https://images.openai.com/static-rsc-4/U-94sLQg07u2YzXu8Y61EefBoONgTY5xU64F-a33SmfW3wfeKuo28ckLjfIX13Pb0MU42GyR_zfXm1r0VLgQZ_BRdhZfZcfQ2zeK-GQ_OHQYP57EQVUECUjyCTei5vrdvnSfA8DNR_VULcGZwy-yL_Dn-RVSx2zZYkrvJasBDDg?purpose=inline)
+
+**Page 1: Store Items**
+
+[Створення інтернет-магазину - online presentation](https://images.openai.com/static-rsc-4/Jcha_LqOiR-BVD9sZrkE9FfwaZT8MlDwLf-thyxlcUgAp06RTaVy9P9nv8L5eANeMV2FhDjoAg_UtlgGT37wOcnPNoPUm-JYnh75Njq-95MgnP8nKeWTy47Vg1T_cd8nuO-A8vzhlNp7dmFASvZ1NTmMAbPyENqa4yfAFU_Slf0?purpose=inline)
+
+**Page 2: Customer Orders**
+
+**CSS concepts demonstrated:**
+
+- `font-size` controls text size.
+- `background-color` changes background colour.
+- `nth-child(even)` selects even rows.
+- `nth-child(odd)` selects odd rows.
+- `font-family` changes the font.
+- `<div>` groups related elements.
+
+## **(d) XML Document and DTD for University Library (8 Marks)**
+
+**XML (Extensible Markup Language)** is used to store and transport structured data.
+
+A DTD (Document Type Definition) defines the legal structure and elements of an XML document.
+
+### **XML Document –&#x20;**`books.xml`
+
+```
+<?xml version="1.0"?>
+
+<!DOCTYPE Library SYSTEM "books.dtd">
+
+<Library>
+
+    <Book code="B101">
+        <Title>Java Programming</Title>
+        <Author>James Gosling</Author>
+        <Year>2020</Year>
+        <Publisher>McGraw Hill</Publisher>
+    </Book>
+
+    <Book code="B102">
+        <Title>Python Basics</Title>
+        <Author>Mark Lutz</Author>
+        <Author>David Beazley</Author>
+        <Year>2021</Year>
+        <Publisher>O'Reilly</Publisher>
+    </Book>
+
+    <Book code="B103">
+        <Title>Web Technology</Title>
+        <Author>Thomas Powell</Author>
+        <Year>2019</Year>
+        <Publisher>Pearson</Publisher>
+    </Book>
+
+    <Book code="B104">
+        <Title>Database Systems</Title>
+        <Author>Ramez Elmasri</Author>
+        <Author>Shamkant Navathe</Author>
+        <Year>2022</Year>
+        <Publisher>Pearson</Publisher>
+    </Book>
+
+    <Book code="B105">
+        <Title>Operating Systems</Title>
+        <Author>Abraham Silberschatz</Author>
+        <Author>Peter Galvin</Author>
+        <Author>Greg Gagne</Author>
+        <Year>2023</Year>
+        <Publisher>Wiley</Publisher>
+    </Book>
+
+</Library>
+```
+
+### **DTD Document –&#x20;**`books.dtd`
+
+```
+<!ELEMENT Library (Book+)>
+
+<!ELEMENT Book
+(Title, Author, Year, Publisher)>
+
+<!ATTLIST Book
+code ID #REQUIRED>
+
+<!ELEMENT Title (#PCDATA)>
+
+<!ELEMENT Author (#PCDATA)>
+
+<!ELEMENT Year (#PCDATA)>
+
+<!ELEMENT Publisher (#PCDATA)>
+
+<!ELEMENT Book EMPTY>
+```
+
+**Correction:** The last line `<!ELEMENT Book EMPTY>` should not be included because Book already has child elements. The correct complete DTD is:
+
+```
+<!ELEMENT Library (Book+)>
+
+<!ELEMENT Book (Title, Author+, Year, Publisher)>
+
+<!ATTLIST Book code ID #REQUIRED>
+
+<!ELEMENT Title (#PCDATA)>
+<!ELEMENT Author (#PCDATA)>
+<!ELEMENT Year (#PCDATA)>
+<!ELEMENT Publisher (#PCDATA)>
+```
+
+**Explanation:**
+
+- `Library` contains one or more Book elements.
+- `Book` contains Title, one or more Authors, Year and Publisher.
+- `code ID #REQUIRED` makes the book code a required unique XML ID.
+- `#PCDATA` represents parsed character data.
+- `Author+` means at least one author is required.
+
+The DTD ensures at least one author, but it cannot enforce a maximum of three authors. That additional restriction would require XML Schema (XSD).
+
+## **(e) JavaScript Mouse Event Demonstration (6 Marks)**
+
+**Aim:** To change displayed text when the mouse pointer moves over it.
+
+**Program:&#x20;**`dynamism.html`
+
+```
+<!DOCTYPE html>
+<html>
+<head>
+<title>JavaScript Dynamism</title>
+
+<script>
+
+function changeText() {
+    document.getElementById("demo").innerHTML =
+    "This is a Demonstration of Dynamism";
+}
+
+function restoreText() {
+    document.getElementById("demo").innerHTML =
+    "The Power of JavaScript is Dynamism";
+}
+
+</script>
+</head>
+
+<body>
+
+<h2 id="demo"
+    onmouseover="changeText()"
+    onmouseout="restoreText()">
+
+The Power of JavaScript is Dynamism
+
+</h2>
+
+</body>
+</html>
+```
+
+**Output:**
+
+Interactive demonstration – move your pointer over the text.
+
+The Power of JavaScript is DynamismClick to simulate mouse-over / mouse-out
+
+**Explanation:**
+
+1. `onmouseover` executes when the mouse pointer enters the text.
+2. `changeText()` changes the displayed text.
+3. `onmouseout` executes when the mouse pointer leaves the text.
+4. `restoreText()` restores the original text.
+5. `innerHTML` changes the HTML content of an element.
+
+## **(f) WAP Protocol Stack and WML Elements (6 Marks)**
+
+### **WAP Protocol Stack**
+
+WAP stands for Wireless Application Protocol. It is a set of communication protocols designed to provide internet services to wireless devices, especially early mobile phones.
+
+The WAP protocol stack consists of five main layers.
+
+**WAE – Wireless Application Environment**
+
+Application and WML content
+
+**WSP – Wireless Session Protocol**
+
+Session management
+
+**WTP – Wireless Transaction Protocol**
+
+Transaction handling
+
+**WTLS – Wireless Transport Layer Security**
+
+Security and encryption
+
+**WDP – Wireless Datagram Protocol**
+
+Transport services
+
+**Bearer Networks**
+
+SMS, CSD, GPRS etc.
+
+**Functions of the layers:**
+
+1. **WAE:** Provides the application environment and supports WML applications.
+2. **WSP:** Provides session management between client and server.
+3. **WTP:** Provides reliable transaction services.
+4. **WTLS:** Provides security, authentication and encryption.
+5. **WDP:** Provides a common transport service over different wireless networks.
+
+### **WML Elements**
+
+WML stands for Wireless Markup Language. It was used to create webpages for early mobile devices.
+
+**1. WML Tables**
+
+Tables are used to display data in rows and columns.
+
+```
+<wml>
+<card id="one" title="Students">
+
+<p>
+<table columns="2">
+<tr>
+<td>Name</td>
+<td>Marks</td>
+</tr>
+
+<tr>
+<td>Rahul</td>
+<td>80</td>
+</tr>
+
+</table>
+</p>
+
+</card>
+</wml>
+```
+
+**2. WML Images**
+
+The `img` element is used to display an image.
+
+```
+<wml>
+<card id="one" title="Image">
+
+<p>
+<img src="logo.wbmp"
+     alt="Institute Logo"/>
+</p>
+
+</card>
+</wml>
+```
+
+**3. WML Anchor Element**
+
+The `anchor` element creates a hyperlink or an action that allows users to navigate to another card or resource.
+
+```
+<wml>
+<card id="one" title="Home">
+
+<p>
+Welcome to Institute.
+
+<anchor>
+Visit Next Page
+<go href="#two"/>
+</anchor>
+
+</p>
+
+</card>
+
+<card id="two" title="Next Page">
+<p>Welcome to the Next Page.</p>
+</card>
+
+</wml>
+```
+
+**Note:** WAP and WML are legacy technologies. They are important here for understanding the historical development of mobile web applications.
+
+# **QUESTION 2 – BLOCK 2 (40 Marks)**
+
+## **(a) Explain the following (10 Marks)**
+
+### **(i) Features of Dynamic Web Pages**
+
+A dynamic webpage is a webpage whose content can change depending on user input, database information, time or other conditions.
+
+**Features:**
+
+1. Content changes according to user interaction.
+2. Can retrieve information from databases.
+3. Supports user login and registration.
+4. Provides personalized information.
+5. Can update content without manually editing every page.
+6. Uses technologies such as JavaScript, JSP, PHP and ASP.NET.
+
+**Example:** An online shopping website displays different products depending on the user's search.
+
+[WebPe WA Store](https://images.openai.com/static-rsc-4/DIjA6H9U-QoPzOsgJ1vZ93aIwSggkx4ZdLCgZumUAZHuGBN58D7p4RkUdQeeyBWaZE1fupIWh2UwwMlswwOnWAJdwizZVDNFhvzAC-UeaSCXkkUNUiB9an6XuqSLdrwnzb51hGgVGPpm6hUecMD1FMIzb3YwF-mvHGEIphacwiI?purpose=inline)
+
+[wa.webpe.in](https://wa.webpe.in/?utm_source=chatgpt.com)
+
+### **(ii) MVC Architecture**
+
+MVC stands for Model-View-Controller. It is a software design pattern used to separate an application into three components.
+
+**User**
+
+**Controller**
+
+Receives and processes user requests
+
+**Model**
+
+Business logic and database operations
+
+**View**
+
+User interface and presentation
+
+**Components:**
+
+1. **Model:** Handles application data and business logic.
+2. **View:** Displays information to the user.
+3. **Controller:** Receives user requests and connects the Model and View.
+
+**Example:** In a student management system:
+
+- Model stores student information.
+- View displays student details.
+- Controller handles requests to add or update students.
+
+**Advantages:**
+
+- Easy maintenance.
+- Code reusability.
+- Separation of responsibilities.
+- Easier testing and development.
+
+### **(iii) Tools for Client-side Scripting**
+
+Client-side scripting means executing scripts in the user's web browser instead of on the web server.
+
+Important tools and technologies include:
+
+| Tool                    | Purpose                                                 |
+| ----------------------- | ------------------------------------------------------- |
+| HTML                    | Defines webpage structure.                              |
+| CSS                     | Controls webpage appearance.                            |
+| JavaScript              | Adds dynamic behaviour and interactivity.               |
+| jQuery                  | Simplifies JavaScript programming and DOM manipulation. |
+| TypeScript              | Adds static typing to JavaScript.                       |
+| Browser Developer Tools | Helps debug and inspect webpages.                       |
+
+**Example:**
+
+```
+<button onclick="show()">Click Me</button>
+
+<script>
+function show() {
+    alert("Welcome!");
+}
+</script>
+```
+
+### **(iv) HTTP Methods**
+
+HTTP methods specify the type of operation that a client wants to perform on a web server.
+
+| Method  | Purpose                                               |
+| ------- | ----------------------------------------------------- |
+| GET     | Retrieves information from a server.                  |
+| POST    | Sends data to a server.                               |
+| PUT     | Creates or replaces a resource.                       |
+| PATCH   | Partially updates a resource.                         |
+| DELETE  | Deletes a resource.                                   |
+| HEAD    | Retrieves response headers without the response body. |
+| OPTIONS | Identifies supported communication methods.           |
+
+**Example:**
+
+When a user opens a webpage, the browser generally sends a GET request.
+
+When a user submits a registration form, the browser may send a POST request.
+
+### **(v) Web Containers**
+
+A Web Container is a component of a web server or application server that manages the execution of web components such as Servlets and JSP pages.
+
+**Functions:**
+
+1. Creates and manages servlet objects.
+2. Handles client requests and server responses.
+3. Manages servlet life cycle.
+4. Provides session management.
+5. Supports security and resource management.
+6. Processes JSP pages.
+
+**Example:** Apache Tomcat is a popular Java web container.
+
+[Building with Tomcat: Guide to Java Servlet Containers | by Nadun Kumarasinghe | Medium](https://images.openai.com/static-rsc-4/ei4YV_Qu8ud-P52pRh0jqSfMmR56XAsssYixtVSxKtnwAg3FBTqYTdhjYQF-l_nhIoxpRX92SsMQtE4AKPKCyiGCQG89PFZpK3EcAVHExGQLj-rgtgcdSzx2JrdssHUo9mYjyjAlKO-BpNk67NAT50ol1sWSLEYs9kklPczG7Kw?purpose=inline)
+
+[medium.com](https://medium.com/%40n3d/building-with-tomcat-guide-to-java-servlet-containers-0097cee9d4da?utm_source=chatgpt.com)
+
+## **(b) JSP Concepts (10 Marks)**
+
+JSP stands for JavaServer Pages. It is a server-side technology used to create dynamic webpages using Java.
+
+### **(i) Page and Include Directives of JSP**
+
+JSP directives provide instructions to the JSP container.
+
+**1. Page Directive**
+
+The page directive defines page-level settings such as importing packages, content type and error handling.
+
+Syntax:
+
+```
+<%@ page attribute="value" %>
+```
+
+Example:
+
+```
+<%@ page language="java"
+         import="java.util.*"
+         contentType="text/html" %>
+
+<html>
+<body>
+
+<h2>Welcome to JSP</h2>
+
+</body>
+</html>
+```
+
+**2. Include Directive**
+
+The include directive includes the contents of another file during translation of the JSP page.
+
+Syntax:
+
+```
+<%@ include file="filename.jsp" %>
+```
+
+Example:
+
+`header.jsp`
+
+```
+<h2>Welcome to My Website</h2>
+<hr>
+```
+
+`index.jsp`
+
+```
+<html>
+<body>
+
+<%@ include file="header.jsp" %>
+
+<p>This is the main webpage.</p>
+
+</body>
+</html>
+```
+
+The contents of `header.jsp` are included in `index.jsp`.
+
+### **(ii) JSP Scriptlet to Display First 8 Double-digit Positive Even Numbers**
+
+**Program:&#x20;**`even.jsp`
+
+```
+<html>
+<body>
+
+<h2>First 8 Double Digit Even Numbers</h2>
+
+<%
+for(int i = 10; i <= 24; i += 2) {
+    out.println(i + "<br>");
+}
+%>
+
+</body>
+</html>
+```
+
+**Output:**
+
+```
+First 8 Double Digit Even Numbers
+
+10
+12
+14
+16
+18
+20
+22
+24
+```
+
+A JSP scriptlet is written between `<%` and `%>` and contains Java statements.
+
+### **(iii)&#x20;**`<jsp:useBean>`**&#x20;and&#x20;**`<jsp:plugin>`**&#x20;Action Elements**
+
+**1.&#x20;**`<jsp:useBean>`
+
+This action element is used to create or locate a JavaBean object.
+
+Example:
+
+```
+<jsp:useBean
+    id="student"
+    class="Student"
+    scope="page"
+/>
+```
+
+Here:
+
+- `id` specifies the bean name.
+- `class` specifies the JavaBean class.
+- `scope` specifies the object's availability.
+
+**2.&#x20;**`<jsp:plugin>`
+
+This action element was used to generate browser-specific HTML for embedding Java applets or JavaBeans.
+
+Example:
+
+```
+<jsp:plugin
+    type="applet"
+    code="MyApplet.class"
+    width="300"
+    height="200">
+</jsp:plugin>
+```
+
+It was historically used to embed Java applets in webpages. Applet support is obsolete in modern browsers.
+
+### **(iv)&#x20;**`out`**&#x20;and&#x20;**`exception`**&#x20;Implicit Objects in JSP**
+
+JSP provides implicit objects that can be used without declaring them.
+
+**1. out Object**
+
+The `out` object is used to send content to the browser.
+
+Example:
+
+```
+<%
+out.println("Welcome to JSP");
+out.println("<br>Hello Student");
+%>
+```
+
+Output:
+
+```
+Welcome to JSP
+Hello Student
+```
+
+**2. exception Object**
+
+The `exception` object represents an exception that occurred during JSP processing. It is available on error pages.
+
+Example:
+
+`error.jsp`
+
+```
+<%@ page isErrorPage="true" %>
+
+<html>
+<body>
+
+<h2>An Error Occurred</h2>
+
+<%
+out.println(exception.getMessage());
+%>
+
+</body>
+</html>
+```
+
+The `exception` implicit object is available when `isErrorPage="true"` is specified.
+
+### **(v) Steps of JSP Page Processing**
+
+When a browser requests a JSP page, the JSP container performs the following steps:
+
+1\. Browser sends JSP request
+
+2\. JSP page is translated into Servlet source code
+
+3\. Servlet source code is compiled
+
+4\. Servlet class is loaded
+
+5\. Servlet object is created
+
+6\. Request is processed
+
+7\. HTML response is sent to browser
+
+**Explanation:**
+
+1. Browser sends a request for a JSP page.
+2. JSP container translates JSP into Servlet source code.
+3. Servlet source code is compiled into bytecode.
+4. The Servlet class is loaded.
+5. An object of the Servlet is created.
+6. The Servlet processes the request and generates a response.
+7. The browser displays the returned HTML.
+
+*Note: Translation and compilation generally occur on the first request or when the JSP is modified. They do not need to happen on every request.*
+
+## **(c) JSP Programs (10 Marks)**
+
+### **(i) JSP Program to Accept Alpha and Beta and Display Multiplication**
+
+**File:&#x20;**`multiply.jsp`
+
+```
+<html>
+<body>
+
+<h2>Multiplication of Two Numbers</h2>
+
+<form method="post">
+
+    Enter Alpha:
+    <input type="number" name="alpha"
+           step="any" required>
+
+    <br><br>
+
+    Enter Beta:
+    <input type="number" name="beta"
+           step="any" required>
+
+    <br><br>
+
+    <input type="submit" value="Multiply">
+
+</form>
+
+<%
+String a = request.getParameter("alpha");
+String b = request.getParameter("beta");
+
+if(a != null && b != null) {
+
+    try {
+        double alpha = Double.parseDouble(a);
+        double beta = Double.parseDouble(b);
+
+        double result = alpha * beta;
+%>
+
+<h3>Alpha = <%= alpha %></h3>
+<h3>Beta = <%= beta %></h3>
+<h3>Multiplication = <%= result %></h3>
+
+<%
+    } catch(NumberFormatException e) {
+        out.println("Invalid input!");
+    }
+}
+%>
+
+</body>
+</html>
+```
+
+**Sample Output:**
+
+**Multiplication of Two Numbers**
+
+Enter Alpha
+
+Enter Beta
+
+Illustrative result (the actual JSP runs on the server)
+
+**Alpha = 10**
+
+**Beta = 5**
+
+**Multiplication = 50**
+
+### **(ii) JSP Program to Create Cookies for Student ID and Programme**
+
+A cookie is a small piece of information stored in the user's browser. It can be used to remember information between requests.
+
+**File:&#x20;**`student.jsp`
+
+```
+<html>
+<body>
+
+<h2>Student Information</h2>
+
+<form method="post">
+
+    Student ID:
+    <input type="text" name="sid" required>
+
+    <br><br>
+
+    Programme:
+    <input type="text" name="programme" required>
+
+    <br><br>
+
+    <input type="submit" value="Submit">
+
+</form>
+
+<%
+String sid = request.getParameter("sid");
+String programme = request.getParameter("programme");
+
+if(sid != null && programme != null &&
+   !sid.trim().isEmpty() &&
+   !programme.trim().isEmpty()) {
+
+    Cookie c1 = new Cookie("StudentID", sid);
+    Cookie c2 = new Cookie("Programme", programme);
+
+    c1.setMaxAge(60 * 60 * 24);
+    c2.setMaxAge(60 * 60 * 24);
+
+    c1.setPath("/");
+    c2.setPath("/");
+
+    response.addCookie(c1);
+    response.addCookie(c2);
+
+    out.println("Cookies Created Successfully!");
+}
+%>
+
+</body>
+</html>
+```
+
+**Sample Output:**
+
+```
+Student Information
+
+Student ID:  101
+Programme:   MCA
+
+[Submit]
+
+Cookies Created Successfully!
+```
+
+The program creates two cookies:
+
+| Cookie name | Value |
+| ----------- | ----- |
+| StudentID   | 101   |
+| Programme   | MCA   |
+
+## **(d) Student Examination System Using JSP, JDBC and Database (10 Marks)**
+
+**Aim:** To develop a web-based Student Examination System using JSP and JDBC with a database backend.
+
+### **1. Software Requirements**
+
+| Software      | Purpose                        |
+| ------------- | ------------------------------ |
+| Java JDK      | Java programming               |
+| Apache Tomcat | Web server / Servlet container |
+| MySQL         | Database management            |
+| JDBC          | Database connectivity          |
+| JSP           | Dynamic webpages               |
+| HTML          | User interface                 |
+
+### **2. Database Creation**
+
+Create a database named `StudentDB`.
+
+```
+CREATE DATABASE StudentDB;
+
+USE StudentDB;
+```
+
+**Create Student table:**
+
+```
+CREATE TABLE Student (
+    StudentID INT PRIMARY KEY,
+    Name VARCHAR(50),
+    ProgrammeCode VARCHAR(20),
+    DateOfEnrolment DATE
+);
+```
+
+**Create FeePaid table:**
+
+```
+CREATE TABLE FeePaid (
+    StudentID INT,
+    Semester INT,
+    dateofPayment DATE,
+    AmountPaid DECIMAL(10,2),
+
+    FOREIGN KEY (StudentID)
+    REFERENCES Student(StudentID)
+);
+```
+
+### **3. Database Connection**
+
+Create a file named `db.jsp`.
+
+```
+<%@ page import="java.sql.*" %>
+
+<%
+String url =
+"jdbc:mysql://localhost:3306/StudentDB";
+
+String user = "root";
+String password = "root";
+
+Class.forName("com.mysql.cj.jdbc.Driver");
+
+Connection con =
+DriverManager.getConnection(url, user, password);
+%>
+```
+
+Replace the username and password with your MySQL credentials.
+
+### **4. Student Registration Form**
+
+Create `student.jsp`.
+
+```
+<%@ page import="java.sql.*" %>
+
+<html>
+<body>
+
+<h2>Student Registration</h2>
+
+<form method="post">
+
+Student ID:
+<input type="number" name="id" required>
+<br><br>
+
+Student Name:
+<input type="text" name="name" required>
+<br><br>
+
+Programme Code:
+<input type="text" name="programme" required>
+<br><br>
+
+Date of Enrolment:
+<input type="date" name="date" required>
+<br><br>
+
+<input type="submit" value="Register">
+
+</form>
+
+<%
+if(request.getMethod().equals("POST")) {
+
+    try {
+        Class.forName("com.mysql.cj.jdbc.Driver");
+
+        Connection con = DriverManager.getConnection(
+            "jdbc:mysql://localhost:3306/StudentDB",
+            "root", "root");
+
+        PreparedStatement ps = con.prepareStatement(
+            "INSERT INTO Student VALUES(?,?,?,?)");
+
+        ps.setInt(1,
+            Integer.parseInt(request.getParameter("id")));
+
+        ps.setString(2, request.getParameter("name"));
+
+        ps.setString(3,
+            request.getParameter("programme"));
+
+        ps.setDate(4, Date.valueOf(
+            request.getParameter("date")));
+
+        ps.executeUpdate();
+
+        out.println("Student Registered Successfully!");
+
+        con.close();
+
+    } catch(Exception e) {
+        out.println(e.getMessage());
+    }
+}
+%>
+
+</body>
+</html>
+```
+
+### **5. Fee Payment Form**
+
+Create `fee.jsp`.
+
+```
+<%@ page import="java.sql.*" %>
+
+<html>
+<body>
+
+<h2>Student Fee Payment</h2>
+
+<form method="post">
+
+Student ID:
+<input type="number" name="id" required>
+<br><br>
+
+Semester:
+<input type="number" name="semester" required>
+<br><br>
+
+Date of Payment:
+<input type="date" name="date" required>
+<br><br>
+
+Amount Paid:
+<input type="number" name="amount"
+       step="0.01" required>
+<br><br>
+
+<input type="submit" value="Pay Fee">
+
+</form>
+
+<%
+if(request.getMethod().equals("POST")) {
+
+    try {
+        Class.forName("com.mysql.cj.jdbc.Driver");
+
+        Connection con = DriverManager.getConnection(
+            "jdbc:mysql://localhost:3306/StudentDB",
+            "root", "root");
+
+        PreparedStatement ps = con.prepareStatement(
+            "INSERT INTO FeePaid VALUES(?,?,?,?)");
+
+        ps.setInt(1,
+            Integer.parseInt(request.getParameter("id")));
+
+        ps.setInt(2,
+            Integer.parseInt(request.getParameter("semester")));
+
+        ps.setDate(3, Date.valueOf(
+            request.getParameter("date")));
+
+        ps.setDouble(4,
+            Double.parseDouble(request.getParameter("amount")));
+
+        ps.executeUpdate();
+
+        out.println("Fee Payment Recorded Successfully!");
+
+        con.close();
+
+    } catch(Exception e) {
+        out.println(e.getMessage());
+    }
+}
+%>
+
+</body>
+</html>
+```
+
+### **6. Display Student Examination Records**
+
+Create `display.jsp`.
+
+This page displays Student ID, Student Name, Date of Payment and Amount Paid.
+
+```
+<%@ page import="java.sql.*" %>
+
+<html>
+<body>
+
+<h2>Student Examination System</h2>
+
+<table border="1" cellpadding="10">
+
+<tr>
+    <th>Student ID</th>
+    <th>Student Name</th>
+    <th>Date of Payment</th>
+    <th>Amount Paid</th>
+</tr>
+
+<%
+try {
+
+    Class.forName("com.mysql.cj.jdbc.Driver");
+
+    Connection con = DriverManager.getConnection(
+        "jdbc:mysql://localhost:3306/StudentDB",
+        "root", "root");
+
+    String sql =
+    "SELECT s.StudentID, s.Name, " +
+    "f.dateofPayment, f.AmountPaid " +
+    "FROM Student s INNER JOIN FeePaid f " +
+    "ON s.StudentID = f.StudentID";
+
+    Statement st = con.createStatement();
+
+    ResultSet rs = st.executeQuery(sql);
+
+    while(rs.next()) {
+%>
+
+<tr>
+    <td><%= rs.getInt("StudentID") %></td>
+    <td><%= rs.getString("Name") %></td>
+    <td><%= rs.getDate("dateofPayment") %></td>
+    <td><%= rs.getDouble("AmountPaid") %></td>
+</tr>
+
+<%
+    }
+
+    con.close();
+
+} catch(Exception e) {
+    out.println(e.getMessage());
+}
+%>
+
+</table>
+
+</body>
+</html>
+```
+
+### **7. Sample Database Records**
+
+**Student table:**
+
+| StudentID | Name  | ProgrammeCode | DateOfEnrolment |
+| --------- | ----- | ------------- | --------------- |
+| 101       | Rahul | MCA           | 2026-07-01      |
+| 102       | Amit  | MBA           | 2026-07-05      |
+| 103       | Priya | BCA           | 2026-07-10      |
+
+**FeePaid table:**
+
+| StudentID | Semester | dateofPayment | AmountPaid |
+| --------- | -------- | ------------- | ---------- |
+| 101       | 1        | 2026-07-15    | 15000      |
+| 102       | 1        | 2026-07-16    | 18000      |
+| 103       | 1        | 2026-07-17    | 12000      |
+
+### **8. Expected Browser Output**
+
+**Student Examination System**
+
+Illustrative display.jsp output
+
+| Student ID | Student Name | Date of Payment | Amount Paid |
+| ---------- | ------------ | --------------- | ----------- |
+| 101        | Rahul        | 2026-07-15      | 15000       |
+| 102        | Amit         | 2026-07-16      | 18000       |
+| 103        | Priya        | 2026-07-17      | 12000       |
+
+### **9. Working of the System**
+
+1. Administrator enters student details through the registration form.
+2. JSP receives the submitted information.
+3. JDBC connects JSP to the MySQL database.
+4. Student information is inserted into the Student table.
+5. Fee payment information is inserted into the FeePaid table.
+6. The display page uses an SQL JOIN to retrieve student and payment information.
+7. The results are displayed in an HTML table.
+
+### **10. Project Folder Structure**
+
+```
+StudentExaminationSystem/
+│
+├── student.jsp
+├── fee.jsp
+├── display.jsp
+├── db.jsp
+│
+└── WEB-INF/
+    └── lib/
+        └── mysql-connector-j.jar
+```
+
+**Note:** The example uses MySQL Connector/J. Add its JAR to `WEB-INF/lib` or the application's configured classpath. For an actual deployment, use a shared connection utility, close JDBC resources with try-with-resources, and validate input on the server. The database tables must be created before running the JSP pages.
+
+**Result:** The Student Examination System successfully stores student registration and fee payment details using JDBC and displays the combined records using JSP.
+
+# **Important Viva Preparation**
+
+Here are some questions you may be asked during the practical examination.
+
+| Question                 | Short answer                                                                         |
+| ------------------------ | ------------------------------------------------------------------------------------ |
+| What is HTML?            | HyperText Markup Language, used to create webpages.                                  |
+| What is CSS?             | Cascading Style Sheets, used to style webpages.                                      |
+| What is JavaScript?      | A scripting language used to make webpages interactive.                              |
+| What is XML?             | Extensible Markup Language, used to store and transport structured data.             |
+| What is DTD?             | Document Type Definition, used to define the structure of XML documents.             |
+| What is JSP?             | JavaServer Pages, used to create dynamic server-side webpages.                       |
+| What is JDBC?            | Java Database Connectivity, used to connect Java applications to databases.          |
+| What is MVC?             | Model-View-Controller, a software architectural pattern.                             |
+| What is a cookie?        | Small information stored in the user's browser.                                      |
+| What is a web container? | An environment that manages Servlets and JSP execution.                              |
+| What is HTTP?            | HyperText Transfer Protocol, used for communication between web clients and servers. |
+
+## **Suggested practical preparation order**
+
+1. HTML forms, CSS styling and JavaScript validation.
+2. HTML tables and XML with DTD.
+3. JavaScript event handling.
+4. JSP directives, scriptlets and implicit objects.
+5. JSP forms and cookies.
+6. JDBC database connectivity and SQL JOIN operations.
+
+**One important distinction:** HTML, CSS and JavaScript run primarily in the browser, whereas JSP and JDBC work on the server side.
+
+This distinction is particularly useful for answering viva questions.

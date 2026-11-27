@@ -630,5 +630,3 @@ Exam preparation tips
 - For CRC, always show the XOR division steps.
 - For TCP/IP and ICMP, use classification diagrams.
 - For optical fiber and NIC, draw neat block diagrams.
-
-These answers cover all eight sub-questions in a format suitable for writing in a 5-mark university examination.
