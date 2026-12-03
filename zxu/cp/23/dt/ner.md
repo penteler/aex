@@ -41,8 +41,8 @@ Choose a number e such that:
 
 
 And:
-- \\(\bar d\\) = Mean of differences.
-- \\(s_d\\) = Standard deviation of differences.
+- \\(\bar d\\) = Mean of differences
+- \\(s_d\\) = Standard deviation of differences
 ```
 and you will respond with something resembling this:
 ```
@@ -100,7 +100,7 @@ $$
 $$
 
 And:
-- Mean of differences ($\bar d$).
-- Standard deviation of differences ($s_d$).
+-  $\bar d$ = Mean of differences
+-  $s_d$ = Standard deviation of difference
 ```
 to  make it compatible with github
