@@ -651,7 +651,7 @@ We have to calculate:
 
 ### **(a) Calculate Mean of X and Y**
 
-```
+
 The two regression lines intersect at the point:
 
 $$
