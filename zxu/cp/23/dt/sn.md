@@ -78,11 +78,15 @@ Where:
 - SSW = Sum of squares within groups.
 - SST = Total sum of squares.
 
-\\[ SST=SSB+SSW \\]
+$$
+SST=SSB+SSW
+$$
 
 ### **F-ratio**
 
-\\[ F=\frac{\text{Mean Square Between Groups}} {\text{Mean Square Within Groups}} \\]
+$$
+F=\frac{\text{Mean Square Between Groups}}{\text{Mean Square Within Groups}}
+$$
 
 ### **Procedure**
 
@@ -105,22 +109,31 @@ Where:
 - Population standard deviation (σ) = 22
 
 Since the population is finite and sampling is without replacement, we use the finite population correction.
-
 **Formula:**
 
-\\[ SE=\frac{\sigma}{\sqrt n} \sqrt{\frac{N-n}{N-1}} \\]
+$$
+SE=\frac{\sigma}{\sqrt n}\sqrt{\frac{N-n}{N-1}}
+$$
 
 **Putting the values:**
 
-\\[ SE=\frac{22}{\sqrt{50}} \sqrt{\frac{200-50}{200-1}} \\]
+$$
+SE=\frac{22}{\sqrt{50}}\sqrt{\frac{200-50}{200-1}}
+$$
 
-\\[ =\frac{22}{7.071} \sqrt{\frac{150}{199}} \\]
+$$
+=\frac{22}{7.071}\sqrt{\frac{150}{199}}
+$$
 
-\\[ =3.111\times 0.868 \\]
+$$
+=3.111\times 0.868
+$$
 
-\\[ \boxed{SE=2.70} \\]
+$$
+\boxed{SE=2.70}
+$$
 
-Final Answer
+**Final Answer**
 
 The standard error is approximately **2.70**.
 
@@ -142,11 +155,15 @@ The standard error is approximately **2.70**.
 
 ### **Step 1: Find total frequency**
 
-\\[ N=70 \\]
+$$
+N=70
+$$
 
 ### **Step 2: Calculate N/2**
 
-\\[ \frac N2=\frac{70}{2}=35 \\]
+$$
+\frac N2=\frac{70}{2}=35
+$$
 
 The cumulative frequency just greater than 35 is 47.
 
@@ -154,7 +171,9 @@ Therefore, the median class is **75–99.9**.
 
 ### **Step 3: Apply the median formula**
 
-\\[ Median=L+\frac{\frac N2-CF}{f}\times h \\]
+$$
+Median=L+\frac{\frac N2-CF}{f}\times h
+$$
 
 Where:
 
@@ -166,15 +185,23 @@ Where:
 
 Putting the values:
 
-\\[ Median=75+\frac{35-31}{16}\times25 \\]
+$$
+Median=75+\frac{35-31}{16}\times25
+$$
 
-\\[ =75+\frac4{16}\times25 \\]
+$$
+=75+\frac4{16}\times25
+$$
 
-\\[ =75+6.25 \\]
+$$
+=75+6.25
+$$
 
-\\[ \boxed{Median=81.25} \\]
+$$
+\boxed{Median=81.25}
+$$
 
-Final Answer
+**Final Answer**
 
 **Estimated Median = 81.25**
 
@@ -182,45 +209,78 @@ Final Answer
 
 **Given:**
 
-\\[ n=20 \\]
+$$
+n=20
+$$
 
-\\[ \sum X=15,\quad \sum Y=-6 \\]
+$$
+\sum X=15,\quad \sum Y=-6
+$$
 
-\\[ \sum XY=50 \\]
+$$
+\sum XY=50
+$$
 
-\\[ \sum X^2=61,\quad \sum Y^2=90 \\]
+$$
+\sum X^2=61,\quad \sum Y^2=90
+$$
 
 ### **(a) Correlation Coefficient**
 
 **Formula:**
 
-\\[ r=\frac{n\sum XY-\sum X\sum Y} {\sqrt{[n\sum X^2-(\sum X)^2] [n\sum Y^2-(\sum Y)^2]}} \\]
+$$
+r=\frac{n\sum XY-\sum X\sum Y}
+{\sqrt{[n\sum X^2-(\sum X)^2][n\sum Y^2-(\sum Y)^2]}}
+$$
 
 Substituting values:
 
-\\[ r=\frac{20(50)-(15)(-6)} {\sqrt{[20(61)-15^2][20(90)-(-6)^2]}} \\]
+$$
+r=\frac{20(50)-(15)(-6)}
+{\sqrt{[20(61)-15^2][20(90)-(-6)^2]}}
+$$
 
-\\[ =\frac{1000+90} {\sqrt{(1220-225)(1800-36)}} \\]
+$$
+=\frac{1000+90}
+{\sqrt{(1220-225)(1800-36)}}
+$$
 
-\\[ =\frac{1090}{\sqrt{995\times1764}} \\]
+$$
+=\frac{1090}{\sqrt{995\times1764}}
+$$
 
-\\[ =\frac{1090}{1324.07} \\]
+$$
+=\frac{1090}{1324.07}
+$$
 
-\\[ \boxed{r=0.823} \\]
+$$
+\boxed{r=0.823}
+$$
 
 ### **(b) Slope of Regression Line of Y on X**
 
 The formula is:
 
-\\[ b\_{yx}=\frac{n\sum XY-\sum X\sum Y} {n\sum X^2-(\sum X)^2} \\]
+$$
+b_{yx}=\frac{n\sum XY-\sum X\sum Y}
+{n\sum X^2-(\sum X)^2}
+$$
 
 Substituting values:
 
-\\[ b\_{yx}=\frac{1090}{995} \\]
+$$
+b_{yx}=\frac{1090}{995}
+$$
 
-\\[ \boxed{b\_{yx}=1.095} \\]
+$$
+\boxed{b_{yx}=1.095}
+$$
 
-Final Answers
+**Final Answers**
+
+- **Correlation coefficient:** \(r=0.823\)
+- **Slope of regression line:** \(b_{yx}=1.095\)
 
 - Correlation coefficient = **0.823**
 - Slope of regression line of Y on X = **1.095**
