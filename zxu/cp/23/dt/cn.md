@@ -347,7 +347,7 @@ $$
 Choose a number e such that:
 
 $$
-1<e<20
+1 \lt e \lt 20
 $$
 
 And:
