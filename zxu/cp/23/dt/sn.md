@@ -358,8 +358,8 @@ $$
 
 Where:
 
-- \(\bar d\) = Mean of differences.
-- \(s_d\) = Standard deviation of differences.
+- Mean of differences ($\bar d$).
+- Standard deviation of differences ($s_d$).
 - n = Number of paired observations.
 
 **Hypotheses:**
