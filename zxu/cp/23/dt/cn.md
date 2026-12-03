@@ -1,55 +1,5 @@
 
-# **2. Long-answer questions**
 
-## **2(a) Write the steps of RSA algorithm. Assume p = 3 and q = 11. Calculate encryption and decryption keys. (10 marks)**
-
-**RSA (Rivest-Shamir-Adleman)** is an asymmetric cryptographic algorithm used for secure communication.
-
-It uses two keys:
-
-- **Public key:** Used for encryption.
-- **Private key:** Used for decryption.
-
-### **Steps of RSA algorithm**
-
-**Step 1: Select two prime numbers.**
-
-Given:
-
-$$\
-p=3,\quad q=11\
-$$
-
-**Step 2: Calculate n.**
-
-$$\
-n=p\times q\
-$$
-
-$$\
-n=3\times11=33\
-$$
-
-**Step 3: Calculate Euler's totient function.**
-
-$$\
-\phi(n)=(p-1)(q-1)\
-$$
-
-$$\
-\=(3-1)(11-1)\
-$$
-
-$$\
-\=2\times10=20\
-$$
-
-**Step 4: Select the encryption key (e).**
-
-Choose a number \\(e\\) such that:
-
-$$\
-1
 # **BCS-041: Computer Networks — Complete Solved Question Paper**
 
 Below are exam-oriented answers, arranged according to the question paper. The explanations are kept simple, with definitions, important points, examples and diagrams wherever necessary.
@@ -364,39 +314,59 @@ It uses two keys:
 
 Given:
 
-\\[ p=3,\quad q=11 \\]
+$$
+p=3,\quad q=11
+$$
 
 **Step 2: Calculate n.**
 
-\\[ n=p\times q \\]
+$$
+n=p\times q
+$$
 
-\\[ n=3\times11=33 \\]
+$$
+n=3\times11=33
+$$
 
 **Step 3: Calculate Euler's totient function.**
 
-\\[ \phi(n)=(p-1)(q-1) \\]
+$$
+\phi(n)=(p-1)(q-1)
+$$
 
-\\[ =(3-1)(11-1) \\]
+$$
+=(3-1)(11-1)
+$$
 
-\\[ =2\times10=20 \\]
+$$
+=2\times10=20
+$$
 
 **Step 4: Select the encryption key (e).**
 
 Choose a number e such that:
 
-\\[ 1\<e<20 \\]
+$$
+1<e<20
+$$
 
 And:
 
-\\[ GCD(e,20)=1 \\]
+$$
+GCD(e,20)=1
+$$
 
 Let:
 
-\\[ e=3 \\]
+$$
+e=3
+$$
 
 Since:
 
-\\[ GCD(3,20)=1 \\]
+$$
+GCD(3,20)=1
+$$
 
 The condition is satisfied.
 
@@ -404,36 +374,48 @@ The condition is satisfied.
 
 The decryption key must satisfy:
 
-\\[ (e\times d)\mod\phi(n)=1 \\]
+$$
+(e\times d)\mod\phi(n)=1
+$$
 
 Substitute the values:
 
-\\[ (3\times d)\mod20=1 \\]
+$$
+(3\times d)\mod20=1
+$$
 
 Taking:
 
-\\[ d=7 \\]
+$$
+d=7
+$$
 
 Verification:
 
-\\[ (3\times7)\mod20 \\]
+$$
+(3\times7)\mod20
+$$
 
-\\[ 21\mod20=1 \\]
+$$
+21\mod20=1
+$$
 
 Therefore, d = 7.
 
-Final RSA keys
+### **Final RSA keys**
 
-| Key                | Value   |
-| ------------------ | ------- |
-| Public key (e, n)  | (3, 33) |
+| Key | Value |
+|---|---|
+| Public key (e, n) | (3, 33) |
 | Private key (d, n) | (7, 33) |
 
 **Step 6: Encryption**
 
 The encryption formula is:
 
-\\[ C=M^e\mod n \\]
+$$
+C=M^e\mod n
+$$
 
 Where:
 
@@ -442,26 +424,37 @@ Where:
 
 For example, suppose M = 4.
 
-\\[ C=4^3\mod33 \\]
+$$
+C=4^3\mod33
+$$
 
-\\[ C=64\mod33 \\]
+$$
+C=64\mod33
+$$
 
-\\[ \boxed{C=31} \\]
+$$
+\boxed{C=31}
+$$
 
 **Step 7: Decryption**
 
 The decryption formula is:
 
-\\[ M=C^d\mod n \\]
+$$
+M=C^d\mod n
+$$
 
 Substitute:
 
-\\[ M=31^7\mod33 \\]
+$$
+M=31^7\mod33
+$$
 
-\\[ \boxed{M=4} \\]
+$$
+\boxed{M=4}
+$$
 
 The original message is recovered.
-
 **Conclusion:** RSA uses a public key for encryption and a private key for decryption. In this example, the public key is (3, 33) and the private key is (7, 33).
 
 *Note: These very small numbers are only for educational calculations, not real security.*
