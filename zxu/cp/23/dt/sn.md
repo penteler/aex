@@ -28,27 +28,33 @@ This table represents a probability distribution.
 
 The sum of all probabilities must equal 1.
 
-\\[ \sum P(X)=1 \\]
+$$
+\sum P(X)=1
+$$
 
 ### **(b) Difference between Binomial and Poisson Distribution**
 
-| Binomial Distribution                                                                     | Poisson Distribution                                                                                      |
-| ----------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| Binomial Distribution | Poisson Distribution |
+|---|---|
 | It gives the probability of a particular number of successes in a fixed number of trials. | It gives the probability of a particular number of events occurring in a fixed interval of time or space. |
-| Number of trials is fixed.                                                                | Number of trials is not fixed.                                                                            |
-| Each trial has two possible outcomes: success or failure.                                 | It counts occurrences of an event.                                                                        |
-| Probability of success remains constant.                                                  | Average rate of occurrence remains constant.                                                              |
-| Has two parameters: n and p.                                                              | Has one parameter: λ (lambda).                                                                            |
-| Mean = np.                                                                                | Mean = λ.                                                                                                 |
-| Variance = np(1-p).                                                                       | Variance = λ.                                                                                             |
+| Number of trials is fixed. | Number of trials is not fixed. |
+| Each trial has two possible outcomes: success or failure. | It counts occurrences of an event. |
+| Probability of success remains constant. | Average rate of occurrence remains constant. |
+| Has two parameters: n and p. | Has one parameter: λ (lambda). |
+| Mean = np. | Mean = λ. |
+| Variance = np(1-p). | Variance = λ. |
 
 **Binomial distribution formula:**
 
-\\[ P(X=x)={n\choose x}p^x(1-p)^{n-x} \\]
+$$
+P(X=x)={n\choose x}p^x(1-p)^{n-x}
+$$
 
 **Poisson distribution formula:**
 
-\\[ P(X=x)=\frac{e^{-\lambda}\lambda^x}{x!} \\]
+$$
+P(X=x)=\frac{e^{-\lambda}\lambda^x}{x!}
+$$
 
 ## **Q2. Construct Model ANOVA Table for One-Way Classification (5 marks)**
 

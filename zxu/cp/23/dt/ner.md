@@ -34,6 +34,13 @@ Given:
 \\[ =2\times10=20 \\]
 
 **Step 4: Select the encryption key (e).**
+Choose a number e such that:
+
+
+\\[ <e<20 \\]
+
+
+And:
 ```
 and you will respond with something resembling this:
 ```
@@ -84,4 +91,12 @@ $$\
 $$
 
 **Step 4: Select the encryption key (e).**
+Choose a number e such that:
+
+$$
+1 \lt e \lt 20
+$$
+
+And:
 ```
+to  make it compatible with github
