@@ -350,15 +350,16 @@ We record the marks of the same students:
 - After training.
 
 Since both measurements belong to the same students, a paired t-test is appropriate.
-
 **Formula:**
 
-\\[ t=\frac{\bar d}{s_d/\sqrt n} \\]
+$$
+t=\frac{\bar d}{s_d/\sqrt n}
+$$
 
 Where:
 
-- \\(\bar d\\) = Mean of differences.
-- \\(s_d\\) = Standard deviation of differences.
+- \(\bar d\) = Mean of differences.
+- \(s_d\) = Standard deviation of differences.
 - n = Number of paired observations.
 
 **Hypotheses:**
