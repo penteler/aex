@@ -358,8 +358,8 @@ $$
 
 Where:
 
-- Mean of differences ($\bar d$).
-- Standard deviation of differences ($s_d$).
+- Mean of differences = $\bar d$
+- Standard deviation of differences = $s_d$
 - n = Number of paired observations.
 
 **Hypotheses:**
@@ -397,7 +397,9 @@ We may want to determine whether education level is associated with marriage adj
 
 **Formula:**
 
-\\[ \chi^2=\sum\frac{(O-E)^2}{E} \\]
+$$
+\chi^2=\sum\frac{(O-E)^2}{E}
+$$
 
 Where:
 
@@ -406,7 +408,9 @@ Where:
 
 Expected frequency is calculated as:
 
-\\[ E=\frac{\text{Row Total}\times\text{Column Total}} {\text{Grand Total}} \\]
+$$
+E=\frac{\text{Row Total}\times\text{Column Total}}{\text{Grand Total}}
+$$
 
 **Hypotheses:**
 
@@ -421,9 +425,11 @@ Expected frequency is calculated as:
 4. Calculate the chi-square value.
 5. Calculate degrees of freedom:
 
-\\[ df=(r-1)(c-1) \\]
+$$
+df=(r-1)(c-1)
+$$
 
-6\. Compare the calculated value with the critical chi-square value.
+6. Compare the calculated value with the critical chi-square value.
 
 **Decision:**
 
@@ -454,16 +460,19 @@ We use the **Chi-square test for independence of attributes**.
 
 - H₀: Education level and marriage adjustment are independent.
 - H₁: Education level and marriage adjustment are associated.
-
 ### **Step 2: Calculate expected frequencies**
 
 Formula:
 
-\\[ E=\frac{\text{Row Total}\times\text{Column Total}}{N} \\]
+$$
+E=\frac{\text{Row Total}\times\text{Column Total}}{N}
+$$
 
 For Middle School and Low:
 
-\\[ E=\frac{40\times195}{400}=19.5 \\]
+$$
+E=\frac{40\times195}{400}=19.5
+$$
 
 Similarly, calculate all expected frequencies.
 
@@ -479,32 +488,44 @@ Similarly, calculate all expected frequencies.
 
 Formula:
 
-\\[ \chi^2=\sum\frac{(O-E)^2}{E} \\]
+$$
+\chi^2=\sum\frac{(O-E)^2}{E}
+$$
 
 Using the observed and expected frequencies:
 
-\\[ \chi^2=7.353 \\]
-
+$$
+\chi^2=7.353
+$$
 ### **Step 4: Calculate degrees of freedom**
 
-\\[ df=(r-1)(c-1) \\]
+$$
+df=(r-1)(c-1)
+$$
 
-\\[ =(3-1)(3-1) \\]
+$$
+=(3-1)(3-1)
+$$
 
-\\[ df=4 \\]
+$$
+df=4
+$$
 
 ### **Step 5: Compare with table value**
 
 Given:
 
-\\[ \chi^2\_{(4,0.05)}=9.488 \\]
+$$
+\chi^2_{(4,0.05)}=9.488
+$$
 
 Calculated value:
 
-\\[ 7.353<9.488 \\]
+$$
+7.353<9.488
+$$
 
 Therefore, we do not reject the null hypothesis.
-
 Final Conclusion
 
 There is no statistically significant association between education level and marriage adjustment at the 5% level of significance.
@@ -588,11 +609,15 @@ Two commonly used models are:
 
 **Additive Model:**
 
-\\[ Y=T+S+C+I \\]
+$$
+Y=T+S+C+I
+$$
 
 **Multiplicative Model:**
 
-\\[ Y=T\times S\times C\times I \\]
+$$
+Y=T\times S\times C\times I
+$$
 
 Where T, S, C and I represent the four components.
 
@@ -606,11 +631,15 @@ Regression equations:
 
 (i)
 
-\\[ 8x-10y+66=0 \\]
+$$
+8x-10y+66=0
+$$
 
 (ii)
 
-\\[ 40x-18y-214=0 \\]
+$$
+40x-18y-214=0
+$$
 
 We have to calculate:
 
@@ -622,43 +651,66 @@ We have to calculate:
 
 ### **(a) Calculate Mean of X and Y**
 
+```
 The two regression lines intersect at the point:
 
-\\[ (x,y)=(\bar x,\bar y) \\]
+$$
+(x,y)=(\bar x,\bar y)
+$$
 
 Therefore, solve both equations simultaneously.
 
 Equation (i):
 
-\\[ 8x-10y=-66 \\]
+$$
+8x-10y=-66
+$$
 
 Equation (ii):
 
-\\[ 40x-18y=214 \\]
+$$
+40x-18y=214
+$$
 
 Multiply equation (i) by 5:
 
-\\[ 40x-50y=-330 \\]
+$$
+40x-50y=-330
+$$
 
 Subtract equation (ii):
 
-\\[ -32y=-544 \\]
+$$
+-32y=-544
+$$
 
-\\[ y=17 \\]
+$$
+y=17
+$$
 
 Substitute y = 17 into equation (i):
 
-\\[ 8x-10(17)+66=0 \\]
+$$
+8x-10(17)+66=0
+$$
 
-\\[ 8x-170+66=0 \\]
+$$
+8x-170+66=0
+$$
 
-\\[ 8x=104 \\]
+$$
+8x=104
+$$
 
-\\[ x=13 \\]
+$$
+x=13
+$$
 
 Therefore:
 
-\\[ \boxed{\bar x=13,\quad \bar y=17} \\]
+$$
+\boxed{\bar x=13,\quad \bar y=17}
+$$
 
 ### **(b) Calculate Correlation Coefficient**
 
@@ -666,39 +718,62 @@ First, convert the regression equations into their respective forms.
 
 Equation (i):
 
-\\[ 8x-10y+66=0 \\]
+$$
+8x-10y+66=0
+$$
 
-\\[ 10y=8x+66 \\]
+$$
+10y=8x+66
+$$
 
-\\[ y=0.8x+6.6 \\]
+$$
+y=0.8x+6.6
+$$
 
 Therefore:
 
-\\[ b\_{yx}=0.8 \\]
-
+$$
+b_{yx}=0.8
+$$
 Equation (ii):
 
-\\[ 40x-18y-214=0 \\]
+$$
+40x-18y-214=0
+$$
 
-\\[ 40x=18y+214 \\]
+$$
+40x=18y+214
+$$
 
-\\[ x=0.45y+5.35 \\]
+$$
+x=0.45y+5.35
+$$
 
 Therefore:
 
-\\[ b\_{xy}=0.45 \\]
+$$
+b_{xy}=0.45
+$$
 
 We know:
 
-\\[ r=\sqrt{b\_{xy}\times b\_{yx}} \\]
+$$
+r=\sqrt{b_{xy}\times b_{yx}}
+$$
 
 Substituting:
 
-\\[ r=\sqrt{0.45\times0.8} \\]
+$$
+r=\sqrt{0.45\times0.8}
+$$
 
-\\[ =\sqrt{0.36} \\]
+$$
+=\sqrt{0.36}
+$$
 
-\\[ \boxed{r=0.6} \\]
+$$
+\boxed{r=0.6}
+$$
 
 Since both regression coefficients are positive, the correlation coefficient is also positive.
 
@@ -706,31 +781,47 @@ Since both regression coefficients are positive, the correlation coefficient is 
 
 Given:
 
-\\[ Variance(X)=9 \\]
+$$
+\text{Variance}(X)=9
+$$
 
 We know:
 
-\\[ \sigma_x=\sqrt{Variance(X)} \\]
+$$
+\sigma_x=\sqrt{\text{Variance}(X)}
+$$
 
-\\[ \sigma_x=\sqrt9=3 \\]
+$$
+\sigma_x=\sqrt9=3
+$$
 
 The relationship between regression coefficient and standard deviations is:
 
-\\[ b\_{yx}=r\frac{\sigma_y}{\sigma_x} \\]
+$$
+b_{yx}=r\frac{\sigma_y}{\sigma_x}
+$$
 
 Rearranging:
 
-\\[ \sigma_y=\frac{b\_{yx}\times\sigma_x}{r} \\]
+$$
+\sigma_y=\frac{b_{yx}\times\sigma_x}{r}
+$$
 
 Substituting:
 
-\\[ \sigma_y=\frac{0.8\times3}{0.6} \\]
+$$
+\sigma_y=\frac{0.8\times3}{0.6}
+$$
 
-\\[ =\frac{2.4}{0.6} \\]
+$$
+=\frac{2.4}{0.6}
+$$
 
-\\[ \boxed{\sigma_y=4} \\]
+$$
+\boxed{\sigma_y=4}
+$$
 
-Final Answers
+### **Final Answers**
 
 - (a) Mean of X = **13**, Mean of Y = **17**
 - (b) Correlation coefficient = **0.6**
