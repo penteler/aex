@@ -111,11 +111,24 @@ AND Issue.memberID = 'M001';
 ```
 
 ### **(iii) Count the number of books issued to each member.**
+right version:
+```
+SELECT memberID, COUNT(book_id) AS books_issued
+FROM Issue
+GROUP BY memberID;
 
+```
+wrong version
 ```
 SELECT memberID, COUNT(book_id)
 FROM Issue
 GROUP BY memberID;
+```
+or we can just:
+```
+SELECT COUNT(book_id) AS total_books_issued
+FROM Issue;
+
 ```
 
 ### **(iv) List all books in alphabetical order of title.**
